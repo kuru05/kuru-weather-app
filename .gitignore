@@ -1,0 +1,42 @@
+# ============================================================
+# Weather Secure App — .gitignore
+# ============================================================
+
+# Dépendances
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Clés API et secrets — NE JAMAIS COMMITER
+# Copier constants.example.js -> constants.js et le compléter localement
+src/config/constants.js
+
+# Native (générés par expo prebuild)
+ios/
+android/
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs / outils
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Tests / couverture
+coverage/
+
+# Variables d'environnement (si utilisées)
+.env
+.env.local
